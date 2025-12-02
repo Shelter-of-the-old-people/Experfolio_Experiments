@@ -1,0 +1,675 @@
+{
+  "metadata": {
+    "total_queries": 50,
+    "dataset_size": 652,
+    "generation_date": "2025-01-10",
+    "purpose": "KURE-v1 쿼리 최적화 실험"
+  },
+  "queries": [
+    {
+      "id": 1,
+      "category": "OR_CONDITION",
+      "base_query": "Python이나 Java 경험이 있는 백엔드 개발자",
+      "variants": [
+        {"type": "original", "text": "Python이나 Java 경험이 있는 백엔드 개발자"},
+        {"type": "short", "text": "Python Java 백엔드"},
+        {"type": "long", "text": "Python 또는 Java를 사용하여 서버 개발 경험이 있고 백엔드 엔지니어링을 담당할 수 있는 개발자"},
+        {"type": "alternative", "text": "Python 혹은 Java 백엔드 개발 경력자"}
+      ],
+      "expected_match_count": "130-150",
+      "test_purpose": "OR 조건 처리 - 양쪽 기술 균형 검증"
+    },
+    {
+      "id": 2,
+      "category": "OR_CONDITION",
+      "base_query": "React나 Vue 경험이 있는 프론트엔드 개발자",
+      "variants": [
+        {"type": "original", "text": "React나 Vue 경험이 있는 프론트엔드 개발자"},
+        {"type": "short", "text": "React Vue 프론트엔드"},
+        {"type": "long", "text": "React 또는 Vue.js를 활용한 웹 프론트엔드 개발 경험을 보유한 개발자"},
+        {"type": "alternative", "text": "React 혹은 Vue.js 프론트엔드 엔지니어"}
+      ],
+      "expected_match_count": "50-70",
+      "test_purpose": "OR 조건 - 프론트엔드 프레임워크"
+    },
+    {
+      "id": 3,
+      "category": "OR_CONDITION",
+      "base_query": "Unity나 Unreal Engine 게임 개발 경험자",
+      "variants": [
+        {"type": "original", "text": "Unity나 Unreal Engine 게임 개발 경험자"},
+        {"type": "short", "text": "Unity Unreal 게임개발"},
+        {"type": "long", "text": "Unity 또는 Unreal Engine을 사용하여 게임을 개발한 경험이 있는 게임 개발자"},
+        {"type": "alternative", "text": "Unity 혹은 언리얼 엔진 개발자"}
+      ],
+      "expected_match_count": "80-100",
+      "test_purpose": "OR 조건 - 게임 엔진"
+    },
+    {
+      "id": 4,
+      "category": "OR_CONDITION",
+      "base_query": "Docker나 Kubernetes 경험이 있는 DevOps 엔지니어",
+      "variants": [
+        {"type": "original", "text": "Docker나 Kubernetes 경험이 있는 DevOps 엔지니어"},
+        {"type": "short", "text": "Docker Kubernetes DevOps"},
+        {"type": "long", "text": "Docker 또는 Kubernetes를 활용한 컨테이너 오케스트레이션 경험을 보유한 DevOps 엔지니어"},
+        {"type": "alternative", "text": "Docker 혹은 쿠버네티스 인프라 엔지니어"}
+      ],
+      "expected_match_count": "50-70",
+      "test_purpose": "OR 조건 - 인프라 도구"
+    },
+    {
+      "id": 5,
+      "category": "OR_CONDITION",
+      "base_query": "Swift나 Kotlin으로 모바일 앱 개발 경험자",
+      "variants": [
+        {"type": "original", "text": "Swift나 Kotlin으로 모바일 앱 개발 경험자"},
+        {"type": "short", "text": "Swift Kotlin 모바일"},
+        {"type": "long", "text": "Swift 또는 Kotlin을 사용하여 iOS나 Android 앱을 개발한 경험이 있는 모바일 개발자"},
+        {"type": "alternative", "text": "Swift 혹은 Kotlin 앱 개발자"}
+      ],
+      "expected_match_count": "60-80",
+      "test_purpose": "OR 조건 - 모바일 언어"
+    },
+    {
+      "id": 6,
+      "category": "OR_CONDITION",
+      "base_query": "AWS나 GCP 클라우드 경험이 있는 개발자",
+      "variants": [
+        {"type": "original", "text": "AWS나 GCP 클라우드 경험이 있는 개발자"},
+        {"type": "short", "text": "AWS GCP 클라우드"},
+        {"type": "long", "text": "AWS 또는 Google Cloud Platform을 활용한 클라우드 인프라 구축 및 운영 경험자"},
+        {"type": "alternative", "text": "AWS 혹은 구글 클라우드 엔지니어"}
+      ],
+      "expected_match_count": "40-60",
+      "test_purpose": "OR 조건 - 클라우드 플랫폼"
+    },
+    {
+      "id": 7,
+      "category": "OR_CONDITION",
+      "base_query": "C++이나 C# 개발 경험이 있는 개발자",
+      "variants": [
+        {"type": "original", "text": "C++이나 C# 개발 경험이 있는 개발자"},
+        {"type": "short", "text": "C++ C# 개발"},
+        {"type": "long", "text": "C++ 또는 C#을 사용하여 소프트웨어를 개발한 경험을 보유한 개발자"},
+        {"type": "alternative", "text": "C++ 혹은 C Sharp 프로그래머"}
+      ],
+      "expected_match_count": "90-110",
+      "test_purpose": "OR 조건 - 시스템 언어"
+    },
+    {
+      "id": 8,
+      "category": "OR_CONDITION",
+      "base_query": "Spark나 Airflow 데이터 파이프라인 구축 경험자",
+      "variants": [
+        {"type": "original", "text": "Spark나 Airflow 데이터 파이프라인 구축 경험자"},
+        {"type": "short", "text": "Spark Airflow 파이프라인"},
+        {"type": "long", "text": "Apache Spark 또는 Airflow를 활용하여 데이터 파이프라인을 설계하고 구축한 경험이 있는 데이터 엔지니어"},
+        {"type": "alternative", "text": "Spark 혹은 Airflow 데이터 엔지니어"}
+      ],
+      "expected_match_count": "40-60",
+      "test_purpose": "OR 조건 - 데이터 도구"
+    },
+    {
+      "id": 9,
+      "category": "OR_CONDITION",
+      "base_query": "Spring Boot나 Django 웹 프레임워크 경험자",
+      "variants": [
+        {"type": "original", "text": "Spring Boot나 Django 웹 프레임워크 경험자"},
+        {"type": "short", "text": "Spring Django 웹"},
+        {"type": "long", "text": "Spring Boot 또는 Django를 사용하여 웹 애플리케이션을 개발한 경험이 있는 백엔드 개발자"},
+        {"type": "alternative", "text": "Spring Boot 혹은 장고 백엔드 개발자"}
+      ],
+      "expected_match_count": "30-50",
+      "test_purpose": "OR 조건 - 웹 프레임워크"
+    },
+    {
+      "id": 10,
+      "category": "OR_CONDITION",
+      "base_query": "MySQL이나 PostgreSQL 데이터베이스 경험자",
+      "variants": [
+        {"type": "original", "text": "MySQL이나 PostgreSQL 데이터베이스 경험자"},
+        {"type": "short", "text": "MySQL PostgreSQL DB"},
+        {"type": "long", "text": "MySQL 또는 PostgreSQL을 활용한 데이터베이스 설계 및 쿼리 최적화 경험을 보유한 개발자"},
+        {"type": "alternative", "text": "MySQL 혹은 Postgres 데이터베이스 엔지니어"}
+      ],
+      "expected_match_count": "25-40",
+      "test_purpose": "OR 조건 - 관계형 DB"
+    },
+    {
+      "id": 11,
+      "category": "OR_CONDITION",
+      "base_query": "Figma나 Sketch UI 디자인 툴 경험자",
+      "variants": [
+        {"type": "original", "text": "Figma나 Sketch UI 디자인 툴 경험자"},
+        {"type": "short", "text": "Figma Sketch 디자인"},
+        {"type": "long", "text": "Figma 또는 Sketch를 사용하여 UI/UX 디자인 작업을 수행한 경험이 있는 디자이너"},
+        {"type": "alternative", "text": "Figma 혹은 Sketch UI/UX 디자이너"}
+      ],
+      "expected_match_count": "35-50",
+      "test_purpose": "OR 조건 - 디자인 도구"
+    },
+    {
+      "id": 12,
+      "category": "OR_CONDITION",
+      "base_query": "Jenkins나 GitHub Actions CI/CD 경험자",
+      "variants": [
+        {"type": "original", "text": "Jenkins나 GitHub Actions CI/CD 경험자"},
+        {"type": "short", "text": "Jenkins GitHub Actions CI/CD"},
+        {"type": "long", "text": "Jenkins 또는 GitHub Actions를 활용한 지속적 통합 및 배포 파이프라인 구축 경험이 있는 DevOps 엔지니어"},
+        {"type": "alternative", "text": "Jenkins 혹은 깃허브 액션 파이프라인 개발자"}
+      ],
+      "expected_match_count": "30-45",
+      "test_purpose": "OR 조건 - CI/CD 도구"
+    },
+    {
+      "id": 13,
+      "category": "OR_CONDITION",
+      "base_query": "TensorFlow나 PyTorch 머신러닝 프레임워크 경험자",
+      "variants": [
+        {"type": "original", "text": "TensorFlow나 PyTorch 머신러닝 프레임워크 경험자"},
+        {"type": "short", "text": "TensorFlow PyTorch ML"},
+        {"type": "long", "text": "TensorFlow 또는 PyTorch를 사용하여 머신러닝 모델을 개발하고 학습시킨 경험이 있는 ML 엔지니어"},
+        {"type": "alternative", "text": "TensorFlow 혹은 파이토치 머신러닝 개발자"}
+      ],
+      "expected_match_count": "20-35",
+      "test_purpose": "OR 조건 - ML 프레임워크"
+    },
+    {
+      "id": 14,
+      "category": "OR_CONDITION",
+      "base_query": "Redis나 Memcached 캐싱 솔루션 경험자",
+      "variants": [
+        {"type": "original", "text": "Redis나 Memcached 캐싱 솔루션 경험자"},
+        {"type": "short", "text": "Redis Memcached 캐싱"},
+        {"type": "long", "text": "Redis 또는 Memcached를 활용한 캐싱 시스템 구축 및 성능 최적화 경험을 보유한 백엔드 개발자"},
+        {"type": "alternative", "text": "Redis 혹은 Memcached 백엔드 엔지니어"}
+      ],
+      "expected_match_count": "20-30",
+      "test_purpose": "OR 조건 - 캐싱 시스템"
+    },
+    {
+      "id": 15,
+      "category": "OR_CONDITION",
+      "base_query": "Flutter나 React Native 크로스플랫폼 개발 경험자",
+      "variants": [
+        {"type": "original", "text": "Flutter나 React Native 크로스플랫폼 개발 경험자"},
+        {"type": "short", "text": "Flutter React Native 모바일"},
+        {"type": "long", "text": "Flutter 또는 React Native를 사용하여 iOS와 Android를 동시에 지원하는 크로스플랫폼 앱을 개발한 경험자"},
+        {"type": "alternative", "text": "Flutter 혹은 리액트 네이티브 개발자"}
+      ],
+      "expected_match_count": "25-40",
+      "test_purpose": "OR 조건 - 크로스플랫폼"
+    },
+    {
+      "id": 16,
+      "category": "AMBIGUOUS_SHORT",
+      "base_query": "백엔드 개발자",
+      "variants": [
+        {"type": "original", "text": "백엔드 개발자"},
+        {"type": "slight_expansion", "text": "백엔드 개발 경험자"},
+        {"type": "detailed", "text": "서버 개발 및 API 설계 경험이 있는 백엔드 개발자"},
+        {"type": "natural_sentence", "text": "백엔드 시스템을 개발하고 데이터베이스를 다룰 수 있는 개발자"},
+        {"type": "over_expansion", "text": "Spring Boot, Django, FastAPI 등의 프레임워크를 활용하여 RESTful API를 설계하고 데이터베이스를 최적화하며 서버 아키텍처를 구축할 수 있는 백엔드 엔지니어"}
+      ],
+      "expected_match_count": "120-140",
+      "test_purpose": "짧은 쿼리 - 의미 확장 필요"
+    },
+    {
+      "id": 17,
+      "category": "AMBIGUOUS_SHORT",
+      "base_query": "프론트엔드 개발자",
+      "variants": [
+        {"type": "original", "text": "프론트엔드 개발자"},
+        {"type": "slight_expansion", "text": "프론트엔드 개발 경험자"},
+        {"type": "detailed", "text": "React를 활용한 웹 프론트엔드 개발자"},
+        {"type": "natural_sentence", "text": "사용자 인터페이스를 구현하고 웹 개발을 할 수 있는 프론트엔드 개발자"},
+        {"type": "over_expansion", "text": "React, Vue.js, Angular 등의 프레임워크로 반응형 웹을 구현하고 상태 관리와 성능 최적화를 수행할 수 있는 프론트엔드 엔지니어"}
+      ],
+      "expected_match_count": "75-85",
+      "test_purpose": "짧은 쿼리 - 프론트엔드"
+    },
+    {
+      "id": 18,
+      "category": "AMBIGUOUS_SHORT",
+      "base_query": "데이터 엔지니어",
+      "variants": [
+        {"type": "original", "text": "데이터 엔지니어"},
+        {"type": "slight_expansion", "text": "데이터 파이프라인 개발자"},
+        {"type": "detailed", "text": "Spark와 Airflow를 활용한 데이터 엔지니어"},
+        {"type": "natural_sentence", "text": "대용량 데이터를 처리하고 파이프라인을 구축할 수 있는 데이터 엔지니어"},
+        {"type": "over_expansion", "text": "Spark, Airflow, Kafka를 활용하여 ETL 파이프라인을 설계하고 데이터 웨어하우스를 구축하며 실시간 데이터 스트리밍을 처리할 수 있는 데이터 엔지니어"}
+      ],
+      "expected_match_count": "100-110",
+      "test_purpose": "짧은 쿼리 - 데이터"
+    },
+    {
+      "id": 19,
+      "category": "AMBIGUOUS_SHORT",
+      "base_query": "모바일 개발자",
+      "variants": [
+        {"type": "original", "text": "모바일 개발자"},
+        {"type": "slight_expansion", "text": "모바일 앱 개발 경험자"},
+        {"type": "detailed", "text": "iOS 또는 Android 앱 개발자"},
+        {"type": "natural_sentence", "text": "스마트폰 애플리케이션을 개발할 수 있는 모바일 개발자"},
+        {"type": "over_expansion", "text": "Swift, Kotlin, React Native를 활용하여 iOS와 Android 네이티브 앱을 개발하고 앱 성능을 최적화하며 푸시 알림과 인앱 결제를 구현할 수 있는 모바일 개발자"}
+      ],
+      "expected_match_count": "100-110",
+      "test_purpose": "짧은 쿼리 - 모바일"
+    },
+    {
+      "id": 20,
+      "category": "AMBIGUOUS_SHORT",
+      "base_query": "DevOps 엔지니어",
+      "variants": [
+        {"type": "original", "text": "DevOps 엔지니어"},
+        {"type": "slight_expansion", "text": "DevOps 인프라 관리자"},
+        {"type": "detailed", "text": "Kubernetes와 Docker를 활용한 DevOps 엔지니어"},
+        {"type": "natural_sentence", "text": "CI/CD 파이프라인을 구축하고 인프라를 관리할 수 있는 DevOps 엔지니어"},
+        {"type": "over_expansion", "text": "Kubernetes, Docker, Jenkins를 활용하여 컨테이너 오케스트레이션을 수행하고 자동화된 배포 파이프라인을 구축하며 모니터링 시스템을 운영할 수 있는 DevOps 엔지니어"}
+      ],
+      "expected_match_count": "50-60",
+      "test_purpose": "짧은 쿼리 - DevOps"
+    },
+    {
+      "id": 21,
+      "category": "AMBIGUOUS_SHORT",
+      "base_query": "게임 개발자",
+      "variants": [
+        {"type": "original", "text": "게임 개발자"},
+        {"type": "slight_expansion", "text": "게임 개발 경험자"},
+        {"type": "detailed", "text": "Unity 또는 Unreal Engine 게임 개발자"},
+        {"type": "natural_sentence", "text": "3D 게임을 개발하고 게임 엔진을 다룰 수 있는 게임 개발자"},
+        {"type": "over_expansion", "text": "Unity와 Unreal Engine을 활용하여 3D 게임을 개발하고 게임 물리 엔진을 구현하며 멀티플레이어 네트워킹을 설계할 수 있는 게임 개발자"}
+      ],
+      "expected_match_count": "80-100",
+      "test_purpose": "짧은 쿼리 - 게임"
+    },
+    {
+      "id": 22,
+      "category": "AMBIGUOUS_SHORT",
+      "base_query": "UI/UX 디자이너",
+      "variants": [
+        {"type": "original", "text": "UI/UX 디자이너"},
+        {"type": "slight_expansion", "text": "UI/UX 디자인 경험자"},
+        {"type": "detailed", "text": "Figma를 활용한 UI/UX 디자이너"},
+        {"type": "natural_sentence", "text": "사용자 경험을 설계하고 인터페이스를 디자인할 수 있는 UI/UX 디자이너"},
+        {"type": "over_expansion", "text": "Figma, Sketch를 활용하여 사용자 리서치를 수행하고 와이어프레임과 프로토타입을 제작하며 디자인 시스템을 구축할 수 있는 UI/UX 디자이너"}
+      ],
+      "expected_match_count": "40-50",
+      "test_purpose": "짧은 쿼리 - 디자인"
+    },
+    {
+      "id": 23,
+      "category": "AMBIGUOUS_SHORT",
+      "base_query": "ML 엔지니어",
+      "variants": [
+        {"type": "original", "text": "ML 엔지니어"},
+        {"type": "slight_expansion", "text": "머신러닝 엔지니어"},
+        {"type": "detailed", "text": "PyTorch를 활용한 머신러닝 모델 개발자"},
+        {"type": "natural_sentence", "text": "머신러닝 모델을 개발하고 학습시킬 수 있는 ML 엔지니어"},
+        {"type": "over_expansion", "text": "TensorFlow, PyTorch를 활용하여 딥러닝 모델을 설계하고 하이퍼파라미터를 튜닝하며 모델을 배포하고 성능을 모니터링할 수 있는 머신러닝 엔지니어"}
+      ],
+      "expected_match_count": "25-35",
+      "test_purpose": "짧은 쿼리 - ML"
+    },
+    {
+      "id": 24,
+      "category": "AMBIGUOUS_SHORT",
+      "base_query": "풀스택 개발자",
+      "variants": [
+        {"type": "original", "text": "풀스택 개발자"},
+        {"type": "slight_expansion", "text": "프론트엔드와 백엔드 개발자"},
+        {"type": "detailed", "text": "React와 Spring Boot를 활용한 풀스택 개발자"},
+        {"type": "natural_sentence", "text": "프론트엔드부터 백엔드까지 전체 스택을 다룰 수 있는 풀스택 개발자"},
+        {"type": "over_expansion", "text": "React, Node.js, Spring Boot를 활용하여 프론트엔드 UI부터 백엔드 API, 데이터베이스 설계까지 전체 웹 애플리케이션을 개발할 수 있는 풀스택 엔지니어"}
+      ],
+      "expected_match_count": "25-35",
+      "test_purpose": "짧은 쿼리 - 풀스택"
+    },
+    {
+      "id": 25,
+      "category": "AMBIGUOUS_SHORT",
+      "base_query": "QA 엔지니어",
+      "variants": [
+        {"type": "original", "text": "QA 엔지니어"},
+        {"type": "slight_expansion", "text": "소프트웨어 테스트 엔지니어"},
+        {"type": "detailed", "text": "자동화 테스트를 수행하는 QA 엔지니어"},
+        {"type": "natural_sentence", "text": "소프트웨어 품질을 관리하고 테스트를 수행할 수 있는 QA 엔지니어"},
+        {"type": "over_expansion", "text": "Selenium, JUnit을 활용하여 단위 테스트와 통합 테스트를 작성하고 자동화된 테스트 파이프라인을 구축하며 버그를 추적 관리할 수 있는 QA 엔지니어"}
+      ],
+      "expected_match_count": "30-40",
+      "test_purpose": "짧은 쿼리 - QA"
+    },
+    {
+      "id": 26,
+      "category": "AMBIGUOUS_SHORT",
+      "base_query": "보안 엔지니어",
+      "variants": [
+        {"type": "original", "text": "보안 엔지니어"},
+        {"type": "slight_expansion", "text": "정보보안 전문가"},
+        {"type": "detailed", "text": "웹 애플리케이션 보안 취약점 분석 경험자"},
+        {"type": "natural_sentence", "text": "시스템 보안을 강화하고 취약점을 분석할 수 있는 보안 엔지니어"},
+        {"type": "over_expansion", "text": "OWASP Top 10 보안 취약점을 분석하고 침투 테스트를 수행하며 방화벽과 IDS/IPS를 구축하고 보안 정책을 수립할 수 있는 정보보안 엔지니어"}
+      ],
+      "expected_match_count": "20-30",
+      "test_purpose": "짧은 쿼리 - 보안"
+    },
+    {
+      "id": 27,
+      "category": "AMBIGUOUS_SHORT",
+      "base_query": "임베디드 개발자",
+      "variants": [
+        {"type": "original", "text": "임베디드 개발자"},
+        {"type": "slight_expansion", "text": "임베디드 시스템 개발자"},
+        {"type": "detailed", "text": "C/C++로 펌웨어를 개발하는 임베디드 개발자"},
+        {"type": "natural_sentence", "text": "하드웨어와 소프트웨어를 통합하여 임베디드 시스템을 개발할 수 있는 개발자"},
+        {"type": "over_expansion", "text": "C/C++을 활용하여 MCU 펌웨어를 개발하고 RTOS를 사용하며 센서와 액추에이터를 제어하고 통신 프로토콜을 구현할 수 있는 임베디드 시스템 개발자"}
+      ],
+      "expected_match_count": "15-25",
+      "test_purpose": "짧은 쿼리 - 임베디드"
+    },
+    {
+      "id": 28,
+      "category": "AMBIGUOUS_SHORT",
+      "base_query": "블록체인 개발자",
+      "variants": [
+        {"type": "original", "text": "블록체인 개발자"},
+        {"type": "slight_expansion", "text": "블록체인 기술 개발자"},
+        {"type": "detailed", "text": "스마트 컨트랙트를 개발하는 블록체인 개발자"},
+        {"type": "natural_sentence", "text": "분산 원장 기술을 활용하여 블록체인 애플리케이션을 개발할 수 있는 개발자"},
+        {"type": "over_expansion", "text": "Solidity를 활용하여 스마트 컨트랙트를 작성하고 Ethereum, Hyperledger 기반 DApp을 개발하며 합의 알고리즘을 이해하고 구현할 수 있는 블록체인 개발자"}
+      ],
+      "expected_match_count": "15-25",
+      "test_purpose": "짧은 쿼리 - 블록체인"
+    },
+    {
+      "id": 29,
+      "category": "AMBIGUOUS_SHORT",
+      "base_query": "데이터 분석가",
+      "variants": [
+        {"type": "original", "text": "데이터 분석가"},
+        {"type": "slight_expansion", "text": "데이터 분석 전문가"},
+        {"type": "detailed", "text": "Python과 SQL을 활용한 데이터 분석가"},
+        {"type": "natural_sentence", "text": "데이터를 수집하고 분석하여 인사이트를 도출할 수 있는 데이터 분석가"},
+        {"type": "over_expansion", "text": "Python, SQL, Tableau를 활용하여 대용량 데이터를 분석하고 통계 모델을 구축하며 데이터 시각화를 수행하고 비즈니스 의사결정을 지원할 수 있는 데이터 애널리스트"}
+      ],
+      "expected_match_count": "20-30",
+      "test_purpose": "짧은 쿼리 - 데이터 분석"
+    },
+    {
+      "id": 30,
+      "category": "AMBIGUOUS_SHORT",
+      "base_query": "MLOps 엔지니어",
+      "variants": [
+        {"type": "original", "text": "MLOps 엔지니어"},
+        {"type": "slight_expansion", "text": "머신러닝 운영 엔지니어"},
+        {"type": "detailed", "text": "Kubeflow와 MLflow를 활용한 MLOps 엔지니어"},
+        {"type": "natural_sentence", "text": "머신러닝 모델을 배포하고 운영할 수 있는 MLOps 엔지니어"},
+        {"type": "over_expansion", "text": "Kubernetes, Kubeflow, MLflow를 활용하여 머신러닝 파이프라인을 구축하고 모델을 자동으로 배포하며 성능을 모니터링하고 재학습 프로세스를 자동화할 수 있는 MLOps 엔지니어"}
+      ],
+      "expected_match_count": "15-25",
+      "test_purpose": "짧은 쿼리 - MLOps"
+    },
+    {
+      "id": 31,
+      "category": "SPECIFIC_DETAILED",
+      "base_query": "Kubernetes와 Docker를 활용한 컨테이너 오케스트레이션 경험이 있는 DevOps 엔지니어",
+      "variants": [
+        {"type": "original", "text": "Kubernetes와 Docker를 활용한 컨테이너 오케스트레이션 경험이 있는 DevOps 엔지니어"},
+        {"type": "keyword_list", "text": "Kubernetes Docker 컨테이너 오케스트레이션 DevOps"},
+        {"type": "more_detailed", "text": "Kubernetes 클러스터를 구축하고 Docker 컨테이너를 관리하며 Helm 차트를 작성하여 마이크로서비스 아키텍처를 운영할 수 있는 DevOps 엔지니어"},
+        {"type": "concise", "text": "K8s와 Docker로 컨테이너 관리하는 DevOps"}
+      ],
+      "expected_match_count": "25-35",
+      "test_purpose": "구체적 기술 스택 - 인프라"
+    },
+    {
+      "id": 32,
+      "category": "SPECIFIC_DETAILED",
+      "base_query": "Spring Boot와 JPA로 REST API를 개발한 경험이 있는 백엔드 개발자",
+      "variants": [
+        {"type": "original", "text": "Spring Boot와 JPA로 REST API를 개발한 경험이 있는 백엔드 개발자"},
+        {"type": "keyword_list", "text": "Spring Boot JPA REST API 백엔드"},
+        {"type": "more_detailed", "text": "Spring Boot 프레임워크와 JPA/Hibernate를 사용하여 RESTful API를 설계하고 구현하며 데이터베이스 연동과 트랜잭션 관리를 수행할 수 있는 백엔드 개발자"},
+        {"type": "concise", "text": "Spring Boot REST API 백엔드"}
+      ],
+      "expected_match_count": "15-25",
+      "test_purpose": "구체적 기술 스택 - 백엔드 프레임워크"
+    },
+    {
+      "id": 33,
+      "category": "SPECIFIC_DETAILED",
+      "base_query": "React와 TypeScript로 대규모 웹 애플리케이션을 개발한 프론트엔드 개발자",
+      "variants": [
+        {"type": "original", "text": "React와 TypeScript로 대규모 웹 애플리케이션을 개발한 프론트엔드 개발자"},
+        {"type": "keyword_list", "text": "React TypeScript 웹 애플리케이션 프론트엔드"},
+        {"type": "more_detailed", "text": "React와 TypeScript를 사용하여 컴포넌트 기반 아키텍처를 설계하고 Redux 또는 Context API로 상태 관리를 구현하며 성능 최적화를 수행한 프론트엔드 개발자"},
+        {"type": "concise", "text": "React TypeScript 프론트"}
+      ],
+      "expected_match_count": "10-20",
+      "test_purpose": "구체적 기술 스택 - 프론트엔드"
+    },
+    {
+      "id": 34,
+      "category": "SPECIFIC_DETAILED",
+      "base_query": "Unity로 3D 게임을 개발하고 C# 스크립팅 경험이 있는 게임 개발자",
+      "variants": [
+        {"type": "original", "text": "Unity로 3D 게임을 개발하고 C# 스크립팅 경험이 있는 게임 개발자"},
+        {"type": "keyword_list", "text": "Unity 3D 게임 C# 스크립팅"},
+        {"type": "more_detailed", "text": "Unity 엔진을 활용하여 3D 게임을 개발하고 C# 스크립트로 게임 로직을 구현하며 물리 엔진과 애니메이션 시스템을 다룰 수 있는 게임 개발자"},
+        {"type": "concise", "text": "Unity C# 3D 게임"}
+      ],
+      "expected_match_count": "40-55",
+      "test_purpose": "구체적 기술 스택 - 게임"
+    },
+    {
+      "id": 35,
+      "category": "SPECIFIC_DETAILED",
+      "base_query": "Spark와 Airflow로 데이터 파이프라인을 구축한 데이터 엔지니어",
+      "variants": [
+        {"type": "original", "text": "Spark와 Airflow로 데이터 파이프라인을 구축한 데이터 엔지니어"},
+        {"type": "keyword_list", "text": "Spark Airflow 데이터 파이프라인 데이터엔지니어"},
+        {"type": "more_detailed", "text": "Apache Spark로 대용량 데이터를 처리하고 Airflow로 ETL 워크플로우를 스케줄링하며 데이터 품질을 관리할 수 있는 데이터 엔지니어"},
+        {"type": "concise", "text": "Spark Airflow 파이프라인"}
+      ],
+      "expected_match_count": "20-30",
+      "test_purpose": "구체적 기술 스택 - 데이터"
+    },
+    {
+      "id": 36,
+      "category": "SPECIFIC_DETAILED",
+      "base_query": "Swift로 iOS 네이티브 앱을 개발하고 UIKit 경험이 있는 모바일 개발자",
+      "variants": [
+        {"type": "original", "text": "Swift로 iOS 네이티브 앱을 개발하고 UIKit 경험이 있는 모바일 개발자"},
+        {"type": "keyword_list", "text": "Swift iOS UIKit 네이티브 앱 모바일"},
+        {"type": "more_detailed", "text": "Swift 언어로 iOS 앱을 개발하고 UIKit 프레임워크로 사용자 인터페이스를 구현하며 Core Data와 네트워킹을 다룰 수 있는 iOS 개발자"},
+        {"type": "concise", "text": "Swift iOS UIKit"}
+      ],
+      "expected_match_count": "25-35",
+      "test_purpose": "구체적 기술 스택 - iOS"
+    },
+    {
+      "id": 37,
+      "category": "SPECIFIC_DETAILED",
+      "base_query": "PyTorch로 딥러닝 모델을 개발하고 GPU 가속 경험이 있는 ML 엔지니어",
+      "variants": [
+        {"type": "original", "text": "PyTorch로 딥러닝 모델을 개발하고 GPU 가속 경험이 있는 ML 엔지니어"},
+        {"type": "keyword_list", "text": "PyTorch 딥러닝 GPU ML 엔지니어"},
+        {"type": "more_detailed", "text": "PyTorch 프레임워크로 CNN, RNN 등 딥러닝 모델을 설계하고 CUDA를 활용한 GPU 병렬 처리로 학습 속도를 최적화한 경험이 있는 머신러닝 엔지니어"},
+        {"type": "concise", "text": "PyTorch GPU 딥러닝"}
+      ],
+      "expected_match_count": "10-20",
+      "test_purpose": "구체적 기술 스택 - ML"
+    },
+    {
+      "id": 38,
+      "category": "SPECIFIC_DETAILED",
+      "base_query": "Figma로 UI/UX 디자인을 하고 프로토타이핑 경험이 있는 디자이너",
+      "variants": [
+        {"type": "original", "text": "Figma로 UI/UX 디자인을 하고 프로토타이핑 경험이 있는 디자이너"},
+        {"type": "keyword_list", "text": "Figma UI/UX 디자인 프로토타이핑"},
+        {"type": "more_detailed", "text": "Figma를 사용하여 와이어프레임과 목업을 제작하고 인터랙티브 프로토타입을 구현하며 디자인 시스템을 구축한 경험이 있는 UI/UX 디자이너"},
+        {"type": "concise", "text": "Figma UI/UX 프로토타입"}
+      ],
+      "expected_match_count": "25-35",
+      "test_purpose": "구체적 기술 스택 - 디자인"
+    },
+    {
+      "id": 39,
+      "category": "SPECIFIC_DETAILED",
+      "base_query": "Elasticsearch와 Kibana로 로그 분석 시스템을 구축한 백엔드 엔지니어",
+      "variants": [
+        {"type": "original", "text": "Elasticsearch와 Kibana로 로그 분석 시스템을 구축한 백엔드 엔지니어"},
+        {"type": "keyword_list", "text": "Elasticsearch Kibana 로그 분석 백엔드"},
+        {"type": "more_detailed", "text": "Elasticsearch로 대용량 로그 데이터를 색인하고 검색하며 Kibana로 실시간 모니터링 대시보드를 구축한 경험이 있는 백엔드 엔지니어"},
+        {"type": "concise", "text": "Elasticsearch Kibana 로그"}
+      ],
+      "expected_match_count": "10-20",
+      "test_purpose": "구체적 기술 스택 - 로깅"
+    },
+    {
+      "id": 40,
+      "category": "SPECIFIC_DETAILED",
+      "base_query": "AWS EC2, S3, RDS를 활용한 클라우드 인프라 구축 경험이 있는 개발자",
+      "variants": [
+        {"type": "original", "text": "AWS EC2, S3, RDS를 활용한 클라우드 인프라 구축 경험이 있는 개발자"},
+        {"type": "keyword_list", "text": "AWS EC2 S3 RDS 클라우드 인프라"},
+        {"type": "more_detailed", "text": "AWS EC2로 서버를 배포하고 S3로 정적 파일을 관리하며 RDS로 관계형 데이터베이스를 운영한 경험이 있는 클라우드 엔지니어"},
+        {"type": "concise", "text": "AWS EC2 S3 RDS"}
+      ],
+      "expected_match_count": "15-25",
+      "test_purpose": "구체적 기술 스택 - AWS"
+    },
+    {
+      "id": 41,
+      "category": "DOMAIN_SPECIFIC",
+      "base_query": "핀테크 도메인에서 결제 시스템 개발 경험이 있는 백엔드 개발자",
+      "variants": [
+        {"type": "original", "text": "핀테크 도메인에서 결제 시스템 개발 경험이 있는 백엔드 개발자"},
+        {"type": "short", "text": "핀테크 결제 백엔드"},
+        {"type": "long", "text": "금융 기술 분야에서 안전한 결제 처리 로직을 구현하고 PG사 연동 경험이 있는 핀테크 백엔드 개발자"},
+        {"type": "alternative", "text": "금융 결제 시스템 개발자"}
+      ],
+      "expected_match_count": "10-20",
+      "test_purpose": "도메인 특화 - 핀테크"
+    },
+    {
+      "id": 42,
+      "category": "DOMAIN_SPECIFIC",
+      "base_query": "이커머스 플랫폼에서 상품 관리 및 주문 처리 시스템을 개발한 백엔드 개발자",
+      "variants": [
+        {"type": "original", "text": "이커머스 플랫폼에서 상품 관리 및 주문 처리 시스템을 개발한 백엔드 개발자"},
+        {"type": "short", "text": "이커머스 백엔드"},
+        {"type": "long", "text": "온라인 쇼핑몰에서 상품 카탈로그 관리, 장바구니, 주문 및 결제 플로우를 구현한 경험이 있는 이커머스 백엔드 개발자"},
+        {"type": "alternative", "text": "쇼핑몰 시스템 개발자"}
+      ],
+      "expected_match_count": "10-20",
+      "test_purpose": "도메인 특화 - 이커머스"
+    },
+    {
+      "id": 43,
+      "category": "DOMAIN_SPECIFIC",
+      "base_query": "게임 서버 개발 및 네트워킹 경험이 있는 백엔드 개발자",
+      "variants": [
+        {"type": "original", "text": "게임 서버 개발 및 네트워킹 경험이 있는 백엔드 개발자"},
+        {"type": "short", "text": "게임 서버 백엔드"},
+        {"type": "long", "text": "멀티플레이어 게임의 서버 로직을 구현하고 실시간 통신과 동기화를 처리한 경험이 있는 게임 서버 개발자"},
+        {"type": "alternative", "text": "게임 네트워킹 엔지니어"}
+      ],
+      "expected_match_count": "30-45",
+      "test_purpose": "도메인 특화 - 게임"
+    },
+    {
+      "id": 44,
+      "category": "DOMAIN_SPECIFIC",
+      "base_query": "헬스케어 분야에서 의료 데이터를 다루고 분석한 경험이 있는 데이터 엔지니어",
+      "variants": [
+        {"type": "original", "text": "헬스케어 분야에서 의료 데이터를 다루고 분석한 경험이 있는 데이터 엔지니어"},
+        {"type": "short", "text": "헬스케어 데이터"},
+        {"type": "long", "text": "의료 정보 시스템에서 환자 데이터를 수집하고 ETL 파이프라인을 구축하며 개인정보 보호 규정을 준수한 경험이 있는 헬스케어 데이터 엔지니어"},
+        {"type": "alternative", "text": "의료 데이터 분석가"}
+      ],
+      "expected_match_count": "5-15",
+      "test_purpose": "도메인 특화 - 헬스케어"
+    },
+    {
+      "id": 45,
+      "category": "DOMAIN_SPECIFIC",
+      "base_query": "블록체인 기반 암호화폐 거래소 개발 경험이 있는 개발자",
+      "variants": [
+        {"type": "original", "text": "블록체인 기반 암호화폐 거래소 개발 경험이 있는 개발자"},
+        {"type": "short", "text": "블록체인 거래소"},
+        {"type": "long", "text": "스마트 컨트랙트를 작성하고 암호화폐 지갑 연동 및 거래 매칭 엔진을 구현한 경험이 있는 블록체인 개발자"},
+        {"type": "alternative", "text": "암호화폐 플랫폼 개발자"}
+      ],
+      "expected_match_count": "10-20",
+      "test_purpose": "도메인 특화 - 블록체인"
+    },
+    {
+      "id": 46,
+      "category": "IMPLICIT_INTENT",
+      "base_query": "클린 코드를 작성하고 코드 리뷰 문화를 중시하는 개발자",
+      "variants": [
+        {"type": "original", "text": "클린 코드를 작성하고 코드 리뷰 문화를 중시하는 개발자"},
+        {"type": "short", "text": "클린 코드 개발자"},
+        {"type": "long", "text": "가독성 높은 코드를 작성하고 리팩토링을 수행하며 동료 개발자와 코드 리뷰를 통해 코드 품질을 향상시킨 경험이 있는 개발자"},
+        {"type": "alternative", "text": "코드 품질을 중시하는 개발자"}
+      ],
+      "expected_match_count": "30-50",
+      "test_purpose": "암묵적 의도 - 코드 품질"
+    },
+    {
+      "id": 47,
+      "category": "IMPLICIT_INTENT",
+      "base_query": "성능 최적화에 관심이 많고 병목 지점을 개선한 경험이 있는 개발자",
+      "variants": [
+        {"type": "original", "text": "성능 최적화에 관심이 많고 병목 지점을 개선한 경험이 있는 개발자"},
+        {"type": "short", "text": "성능 최적화 개발자"},
+        {"type": "long", "text": "프로파일링 도구로 성능을 분석하고 캐싱, 인덱싱, 쿼리 최적화를 통해 시스템 성능을 개선한 경험이 있는 개발자"},
+        {"type": "alternative", "text": "성능 튜닝 전문 개발자"}
+      ],
+      "expected_match_count": "25-40",
+      "test_purpose": "암묵적 의도 - 성능"
+    },
+    {
+      "id": 48,
+      "category": "IMPLICIT_INTENT",
+      "base_query": "문제 해결 능력이 뛰어나고 복잡한 버그를 추적한 경험이 있는 개발자",
+      "variants": [
+        {"type": "original", "text": "문제 해결 능력이 뛰어나고 복잡한 버그를 추적한 경험이 있는 개발자"},
+        {"type": "short", "text": "문제 해결 개발자"},
+        {"type": "long", "text": "디버깅 도구를 활용하여 복잡한 시스템 오류를 분석하고 근본 원인을 파악하여 해결한 경험이 있는 개발자"},
+        {"type": "alternative", "text": "트러블슈팅 전문가"}
+      ],
+      "expected_match_count": "20-35",
+      "test_purpose": "암묵적 의도 - 문제 해결"
+    },
+    {
+      "id": 49,
+      "category": "IMPLICIT_INTENT",
+      "base_query": "새로운 기술 학습에 열정적이고 다양한 프로젝트를 경험한 개발자",
+      "variants": [
+        {"type": "original", "text": "새로운 기술 학습에 열정적이고 다양한 프로젝트를 경험한 개발자"},
+        {"type": "short", "text": "학습 능력 개발자"},
+        {"type": "long", "text": "최신 기술 트렌드를 빠르게 습득하고 여러 도메인의 프로젝트에 참여하여 폭넓은 기술 스택을 보유한 개발자"},
+        {"type": "alternative", "text": "빠른 학습 능력의 개발자"}
+      ],
+      "expected_match_count": "40-60",
+      "test_purpose": "암묵적 의도 - 학습"
+    },
+    {
+      "id": 50,
+      "category": "IMPLICIT_INTENT",
+      "base_query": "팀 협업을 중시하고 커뮤니케이션 능력이 우수한 개발자",
+      "variants": [
+        {"type": "original", "text": "팀 협업을 중시하고 커뮤니케이션 능력이 우수한 개발자"},
+        {"type": "short", "text": "협업 중시 개발자"},
+        {"type": "long", "text": "Git 협업 워크플로우를 활용하고 문서화를 철저히 하며 비개발자와도 원활하게 소통한 경험이 있는 개발자"},
+        {"type": "alternative", "text": "커뮤니케이션 강점 개발자"}
+      ],
+      "expected_match_count": "30-50",
+      "test_purpose": "암묵적 의도 - 협업"
+    }
+  ]
+}

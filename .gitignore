@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+venv_*/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Results (선택적으로 커밋 여부 결정)
+results/phase7/search_results.json
+results/phase85/search_results_phase85.json
+results/phase85/checkpoint_phase85.json
+
+# Embeddings (용량이 큰 파일)
+embeddings/*.pkl
+
+# Visualizations (필요시 제외)
+# visualizations/**/*.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# 임시 파일
+*.tmp
+*.bak
